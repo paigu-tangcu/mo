@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>生日快乐！</title>
     <style>
-        /* 原有样式保持不变 */
+        
         * {
             margin: 0;
             padding: 0;
@@ -180,7 +180,7 @@
             animation: sparkle 3s infinite;
         }
         
-        /* 新增滚动图片展示区域样式 */
+        /* 滚动图片展示区域样式 */
         .scroll-section {
             margin: 3rem 0;
         }
@@ -306,7 +306,7 @@
         </div>
         
         <div class="wishes">
-            <p>在这个特别的日子里，送上我最真挚的祝福！愿你的生活充满欢笑与阳光，就像罗德岛带给世界的希望一样。</p>
+            <p>22岁，你要认识更多朋友，你将在峡谷看见更多的美好，你会吃到更美味的食物，你能搞到更多的钱</p>
             <p>感谢你出现在我的生命中，为我的世界增添了如此多的色彩与快乐。</p>
             <p>祝你生日快乐，愿未来所有的日子都璀璨如星！</p>
         </div>
@@ -318,7 +318,6 @@
         
         <div class="photo-gallery" id="photoGallery"></div>
         
-        <!-- 新增的滚动图片展示区域 -->
         <div class="scroll-section">
             <h2 class="scroll-title"></h2>
             <div class="horizontal-scroll-gallery" id="horizontalGallery"></div>
@@ -409,7 +408,7 @@
             });
         }
         
-        // 新增：初始化横向滚动画廊
+        // 初始化横向滚动画廊
         function initHorizontalGallery() {
             const horizontalGallery = document.getElementById('horizontalGallery');
             const photos = [
@@ -453,7 +452,7 @@
             });
         }
         
-        // 滚动动画函数（修改为同时支持两种图片容器）
+        // 滚动动画函数
         function setupScrollAnimations() {
             const photoContainers = document.querySelectorAll('.photo-container, .scroll-item');
             const observer = new IntersectionObserver((entries) => {
@@ -470,4 +469,5 @@
         }
     </script>
 </body>
+
 </html>
